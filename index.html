@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <div class="glow-overlay"></div>
+    <div class="snow-container" id="snow"></div>
+    <div class="sparkles-container" id="sparkles"></div>
+
+    <!-- Screen 1: The Initial Hook -->
+    <section id="screen-1" class="card active">
+        <h1 class="title">Happy New Year ✨</h1>
+        <!-- QR Code Section -->
+        <div class="qr-container">
+            <img src="qr_code.png" alt="Scan for Madam Jii" class="qr-image">
+        </div>
+
+        <p class="instruction">Tap the button to reveal a little secret...</p>
+        <button class="btn primary" onclick="revealSecret()">Open the Secret 😄</button>
+    </section>
+
+    <!-- Screen 2: The Secret Reveal -->
+    <section id="screen-2" class="card">
+        <img src="stylized_portrait.png" alt="Happy New Year" class="reveal-photo">
+        <h1 class="romantic-text">Happy New Year ✨</h1>
+
+
+
+        <div class="reveal-content">
+            <p class="fade-in-text">I want to tell you a little secret...</p>
+            <div class="gradual-reveal">
+                <p class="confession-text fade-in-text delay-1">You actually mean a lot to me.</p>
+                <p class="confession-text fade-in-text delay-2">And I think I'm starting to like you... just a
+                    little</p>
+                <p class="fade-in-text delay-2" style="font-size: 1.5rem; margin-top: 5px;">💗</p>
+            </div>
+
+            <div class="song-lines fade-in-text delay-3">
+                <p class="song-title">🎶 For the girl who loves Kishore kumar</p>
+                <p class="lyric" style="font-style: italic; margin-bottom: 10px;">
+                    "Jis roz se dekha hai usako,<br>
+                    Ham shama jalaana bhool gae.<br>
+                    Dil thaam ke aise baithe hain,<br>
+                    Kaheen aana-jaana bhool gae...<br><br>
+                    Ab aath pahar in aankhon mein,<br>
+                    Vo chanchal mukhada rahata hai." 🌙
+                </p>
+            </div>
+
+            <div class="sweet-note fade-in-text delay-4">
+                <p>Every time you wear a 🥻(Saree) or put on some 💐(Gajra) on her hairs, you look like a dream. I
+                    hope this New Year brings
+                    you as much joy as your favorite K-dramas do! ✨</p>
+            </div>
+
+            <div class="separator fade-in-text delay-4"></div>
+
+            <div class="personal-touches fade-in-text delay-5">
+                <p class="detail-text" style="font-size: 0.8rem; color: #999;">(For the girl who looks stunning in
+                    🥻, smells like 💐, loses herself in 📖(books),
+                    enjoys every 🍜, and lives for 🎭)</p>
+
+            </div>
+
+            <!-- Share Button -->
+            <div class="action-buttons fade-in-text delay-6">
+                <button class="btn share-btn" onclick="shareGreeting()">
+                    <i class="fa-solid fa-share-nodes"></i> Share your Happiness
+                </button>
+            </div>
+        </div>
+
+        <!-- Shy Heart Character -->
+        <div class="shy-heart-wrapper" id="shy-heart">
+            <div class="shy-heart">
+                <div class="eyes">
+                    <div class="eye left"></div>
+                    <div class="eye right"></div>
+                </div>
+                <div class="blush"></div>
+            </div>
+            <div class="heart-bubble">HAPPY NEW YEAR MADAM JIII💗💗💗</div>
+        </div>
+    </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
